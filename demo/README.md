@@ -15,7 +15,7 @@ This is [Heya 4a630eb](https://github.com/honeybadger-io/heya/tree/4a630ebaf4983
 
     bin/rails test test/lib/heya/campaigns/scheduler_test.rb --seed 57829
 
-The reconstructed Gemfile and lock use the first parent's Rails 8.2.0.alpha sources under vendor/rails for bundle preparation. All Rails siblings stay fixed. Only activerecord is replaced with a fresh packaged gem in each test container. The setup prints the selected paths, the loaded constructor and its file digest. A dummy-app backtrace filter removes only the random temporary install prefix so the two errors can be compared with every frame intact.
+The reconstructed Gemfile and lock use the first parent's Rails 8.2.0.alpha sources under vendor/rails for bundle preparation. All Rails siblings stay fixed. Only activerecord is replaced with a fresh packaged gem in each test container. The setup prints the selected paths, the loaded constructor and its file digest. A dummy-app backtrace filter removes only the random temporary install prefix so Rails can display stable Active Record frames across attempts.
 
 Ruby 3.4.8 on Linux x86-64, Bundler 2.6.9, Minitest 5.26.0 and PostgreSQL 18. Each run loads the original dummy schema into a fresh database on an internal Docker network. Action Mailer uses test delivery. This covers 14 scheduler tests on a development snapshot. It makes no claim about released Rails versions, other tests or the separate GlobalID errors.
 

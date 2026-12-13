@@ -1,0 +1,976 @@
+
+--- cfba652 ---
+Successfully installed activerecord-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 25 Gemfile dependencies, 98 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, Minitest 5.26.0
+activerecord-8.2.0.alpha from /tmp/commitkin-gem-20261213-1-lkguu8/gems/activerecord-8.2.0.alpha
+activemodel-8.2.0.alpha from /work/vendor/rails/activemodel
+activesupport-8.2.0.alpha from /work/vendor/rails/activesupport
+railties-8.2.0.alpha from /work/vendor/rails/railties
+/tmp/commitkin-gem-20261213-1-lkguu8/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14 SHA256 acaf3e334ad65b36127fe0f53fa9a519f69bd27bc4e28c61282eb74d60c70e6f
+def initialize(name = nil, as: nil, klass: nil, type_caster: klass&.type_caster)
+Scheduler SHA256 2c96fa5f2fc758e5243dd92969c68948ae0d915db6c19648fb93ef67cf95d324
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: rails/tasks/statistics.rake is deprecated and will be removed in Rails 8.2 without replacement.
+ (called from Kernel#load at /work/Rakefile:20)
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+COMMITKIN_BUNDLE {"installed":"8cfd7c88c24ea38799b763bb9eee2d8568e28e557fa56594149cd712caf49723","dependencies":"8f28ef192f09410c1c589fb8962776df2b5adc1e7b52c97714ae742085309232","artifact":"8cfd7c88c24ea38799b763bb9eee2d8568e28e557fa56594149cd712caf49723"}
+COMMITKIN_TEST_START
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+Run options: --seed 57829
+
+# Running:
+
+..............
+[Minitest::CI] Generating test report in JUnit XML format...
+
+
+Finished in 0.677569s, 20.6621 runs/s, 57.5587 assertions/s.
+14 runs, 39 assertions, 0 failures, 0 errors, 0 skips
+Coverage report generated for Minitest to /work/coverage.
+Line Coverage: 45.74% (7889 / 17249)
+
+--- b165099 ---
+Successfully installed activerecord-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 25 Gemfile dependencies, 98 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, Minitest 5.26.0
+activerecord-8.2.0.alpha from /tmp/commitkin-gem-20261213-1-r3trrp/gems/activerecord-8.2.0.alpha
+activemodel-8.2.0.alpha from /work/vendor/rails/activemodel
+activesupport-8.2.0.alpha from /work/vendor/rails/activesupport
+railties-8.2.0.alpha from /work/vendor/rails/railties
+/tmp/commitkin-gem-20261213-1-r3trrp/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14 SHA256 61931dde0b3f3cf9a38f635233d77c3367762d4a31fc72eb2b2bba927dd1224b
+def initialize(name: nil, as: nil, klass: nil, type_caster: klass&.type_caster)
+Scheduler SHA256 2c96fa5f2fc758e5243dd92969c68948ae0d915db6c19648fb93ef67cf95d324
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: rails/tasks/statistics.rake is deprecated and will be removed in Rails 8.2 without replacement.
+ (called from Kernel#load at /work/Rakefile:20)
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+COMMITKIN_BUNDLE {"installed":"bd875b0c3e019c0810e65ff38be39e9abbe60ba3cf50f3c343593cd49ca0dce9","dependencies":"8f28ef192f09410c1c589fb8962776df2b5adc1e7b52c97714ae742085309232","artifact":"bd875b0c3e019c0810e65ff38be39e9abbe60ba3cf50f3c343593cd49ca0dce9"}
+COMMITKIN_TEST_START
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+Run options: --seed 57829
+
+# Running:
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_deletes_orphaned_campaign_memberships:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:398
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:136
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_concurrent_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:326
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_waits_for_segments_to_match:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:105
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_multiple_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:258
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:232
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:153
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_removes_contacts_from_campaign_at_end:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:212
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:191
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:175
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_immediately_skips_steps_that_have_receipts:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:430
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:72
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:22
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:86
+
+
+[Minitest::CI] Generating test report in JUnit XML format...
+
+
+Finished in 0.271817s, 51.5053 runs/s, 3.6790 assertions/s.
+14 runs, 1 assertions, 0 failures, 14 errors, 0 skips
+Coverage report generated for Minitest to /work/coverage.
+Line Coverage: 45.57% (7860 / 17249)
+
+--- base-final ---
+Successfully installed activerecord-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 25 Gemfile dependencies, 98 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, Minitest 5.26.0
+activerecord-8.2.0.alpha from /tmp/commitkin-gem-20261213-1-fbwjs8/gems/activerecord-8.2.0.alpha
+activemodel-8.2.0.alpha from /work/vendor/rails/activemodel
+activesupport-8.2.0.alpha from /work/vendor/rails/activesupport
+railties-8.2.0.alpha from /work/vendor/rails/railties
+/tmp/commitkin-gem-20261213-1-fbwjs8/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14 SHA256 acaf3e334ad65b36127fe0f53fa9a519f69bd27bc4e28c61282eb74d60c70e6f
+def initialize(name = nil, as: nil, klass: nil, type_caster: klass&.type_caster)
+Scheduler SHA256 2c96fa5f2fc758e5243dd92969c68948ae0d915db6c19648fb93ef67cf95d324
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: rails/tasks/statistics.rake is deprecated and will be removed in Rails 8.2 without replacement.
+ (called from Kernel#load at /work/Rakefile:20)
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+COMMITKIN_BUNDLE {"installed":"b95db4212599df5069fac9a4bafd5ade7ba5358da51a4633b5755800a1ebe807","dependencies":"8f28ef192f09410c1c589fb8962776df2b5adc1e7b52c97714ae742085309232","artifact":"b95db4212599df5069fac9a4bafd5ade7ba5358da51a4633b5755800a1ebe807"}
+COMMITKIN_TEST_START
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+Run options: --seed 57829
+
+# Running:
+
+..............
+[Minitest::CI] Generating test report in JUnit XML format...
+
+
+Finished in 0.804348s, 17.4054 runs/s, 48.4865 assertions/s.
+14 runs, 39 assertions, 0 failures, 0 errors, 0 skips
+Coverage report generated for Minitest to /work/coverage.
+Line Coverage: 45.74% (7889 / 17249)
+
+--- candidate-final ---
+Successfully installed activerecord-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 25 Gemfile dependencies, 98 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, Minitest 5.26.0
+activerecord-8.2.0.alpha from /tmp/commitkin-gem-20261213-1-rzyzvk/gems/activerecord-8.2.0.alpha
+activemodel-8.2.0.alpha from /work/vendor/rails/activemodel
+activesupport-8.2.0.alpha from /work/vendor/rails/activesupport
+railties-8.2.0.alpha from /work/vendor/rails/railties
+/tmp/commitkin-gem-20261213-1-rzyzvk/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14 SHA256 61931dde0b3f3cf9a38f635233d77c3367762d4a31fc72eb2b2bba927dd1224b
+def initialize(name: nil, as: nil, klass: nil, type_caster: klass&.type_caster)
+Scheduler SHA256 2c96fa5f2fc758e5243dd92969c68948ae0d915db6c19648fb93ef67cf95d324
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: rails/tasks/statistics.rake is deprecated and will be removed in Rails 8.2 without replacement.
+ (called from Kernel#load at /work/Rakefile:20)
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+COMMITKIN_BUNDLE {"installed":"3e4f7dd646096ce722f869bf599a15f35121d523cd8bd8b3a08696fa62097a58","dependencies":"8f28ef192f09410c1c589fb8962776df2b5adc1e7b52c97714ae742085309232","artifact":"3e4f7dd646096ce722f869bf599a15f35121d523cd8bd8b3a08696fa62097a58"}
+COMMITKIN_TEST_START
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+Run options: --seed 57829
+
+# Running:
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_deletes_orphaned_campaign_memberships:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:398
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:136
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_concurrent_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:326
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_waits_for_segments_to_match:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:105
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_multiple_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:258
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:232
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:153
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_removes_contacts_from_campaign_at_end:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:212
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:191
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:175
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_immediately_skips_steps_that_have_receipts:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:430
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:72
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:22
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:86
+
+
+[Minitest::CI] Generating test report in JUnit XML format...
+
+
+Finished in 0.245038s, 57.1341 runs/s, 4.0810 assertions/s.
+14 runs, 1 assertions, 0 failures, 14 errors, 0 skips
+Coverage report generated for Minitest to /work/coverage.
+Line Coverage: 45.57% (7860 / 17249)
+
+--- retry-final ---
+Successfully installed activerecord-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 25 Gemfile dependencies, 98 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, Minitest 5.26.0
+activerecord-8.2.0.alpha from /tmp/commitkin-gem-20261213-1-8ji0zv/gems/activerecord-8.2.0.alpha
+activemodel-8.2.0.alpha from /work/vendor/rails/activemodel
+activesupport-8.2.0.alpha from /work/vendor/rails/activesupport
+railties-8.2.0.alpha from /work/vendor/rails/railties
+/tmp/commitkin-gem-20261213-1-8ji0zv/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14 SHA256 61931dde0b3f3cf9a38f635233d77c3367762d4a31fc72eb2b2bba927dd1224b
+def initialize(name: nil, as: nil, klass: nil, type_caster: klass&.type_caster)
+Scheduler SHA256 2c96fa5f2fc758e5243dd92969c68948ae0d915db6c19648fb93ef67cf95d324
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: rails/tasks/statistics.rake is deprecated and will be removed in Rails 8.2 without replacement.
+ (called from Kernel#load at /work/Rakefile:20)
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+COMMITKIN_BUNDLE {"installed":"3e4f7dd646096ce722f869bf599a15f35121d523cd8bd8b3a08696fa62097a58","dependencies":"8f28ef192f09410c1c589fb8962776df2b5adc1e7b52c97714ae742085309232","artifact":"3e4f7dd646096ce722f869bf599a15f35121d523cd8bd8b3a08696fa62097a58"}
+COMMITKIN_TEST_START
+/work/lib/heya/config.rb:3: warning: ostruct was loaded from the standard library, but will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add ostruct to your Gemfile or gemspec to silence this warning.
+DEPRECATION WARNING: require_dependency is deprecated without replacement and will be removed
+in Rails 9.
+
+- Recommendations for applications:
+
+    - If the call is an old one written in the days of the classic autoloader to ensure a
+      certain constant is loaded for constant lookup to work as expected, you can simply
+      remove it.
+
+    - In order to preload classes when the application boots, which may be necessary for
+      things like STIs or Kafka consumers, please check the autoloading guide for modern
+      approaches.
+
+- Recommendations for engines that depend on Rails >= 7.0:
+
+  Same recommendations as for applications, since the classic autoloader is no longer
+  available starting with Rails 7.0.
+
+- Recommendations for engines that support Rails < 7.0:
+
+  Guard the call with a version check just in case the parent application is using
+  the classic autoloader:
+
+      require_dependency "some_file" if Rails::VERSION::MAJOR < 7
+ (called from block (2 levels) in <class:Engine> at /work/lib/heya/engine.rb:27)
+Run options: --seed 57829
+
+# Running:
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_deletes_orphaned_campaign_memberships:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:398
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:136
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_concurrent_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:326
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_waits_for_segments_to_match:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:105
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_multiple_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:258
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_concurrently:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:232
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_parent_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:153
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_removes_contacts_from_campaign_at_end:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:212
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:191
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_campaign_segment:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:175
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_immediately_skips_steps_that_have_receipts:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:430
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_skips_actions_that_don't_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:72
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_campaign_actions_in_order:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:22
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_processes_actions_that_match_segments:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:86
+
+
+[Minitest::CI] Generating test report in JUnit XML format...
+
+
+Finished in 0.255270s, 54.8438 runs/s, 3.9174 assertions/s.
+14 runs, 1 assertions, 0 failures, 14 errors, 0 skips
+Coverage report generated for Minitest to /work/coverage.
+Line Coverage: 45.57% (7860 / 17249)

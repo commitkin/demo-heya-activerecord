@@ -1,0 +1,21 @@
+Run options: --seed 57829
+
+# Running:
+
+E
+
+Error:
+Heya::Campaigns::SchedulerTest#test_it_deletes_orphaned_campaign_memberships:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    /tmp/commitkin-gem-20261213-1-deyoc9/gems/activerecord-8.2.0.alpha/lib/arel/table.rb:14:in 'initialize'
+    lib/heya/active_record_extension.rb:25:in 'Class#new'
+    lib/heya/active_record_extension.rb:25:in 'Heya::ActiveRecordRelationExtension#build_arel'
+    /tmp/commitkin-gem-20261213-1-deyoc9/gems/activerecord-8.2.0.alpha/lib/active_record/relation/query_methods.rb:1669:in 'ActiveRecord::QueryMethods#arel'
+    /tmp/commitkin-gem-20261213-1-deyoc9/gems/activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:262:in 'ActiveRecord::Batches#in_batches'
+    /tmp/commitkin-gem-20261213-1-deyoc9/gems/activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:171:in 'ActiveRecord::Batches#find_in_batches'
+    /tmp/commitkin-gem-20261213-1-deyoc9/gems/activerecord-8.2.0.alpha/lib/active_record/relation/batches.rb:87:in 'ActiveRecord::Batches#find_each'
+    lib/heya/campaigns/scheduler.rb:21:in 'Heya::Campaigns::Scheduler#run'
+    test/lib/heya/campaigns/scheduler_test.rb:9:in 'Heya::Campaigns::SchedulerTest#run_once'
+    test/lib/heya/campaigns/scheduler_test.rb:415:in 'block in <class:SchedulerTest>'
+
+bin/rails test test/lib/heya/campaigns/scheduler_test.rb:398
